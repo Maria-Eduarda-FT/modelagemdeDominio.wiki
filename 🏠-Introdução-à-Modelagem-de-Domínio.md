@@ -42,7 +42,13 @@ A modelagem de domínio não se limita à construção de diagramas — ela envo
 
 **d)Diagrama formal (UML, DFD)**
 
-**2 - Compare as explicações dadas em cada perspectiva quanto a clareza e facilidade de entendimento, tipo de público alvo, curva de aprendizado necessária para criar e compreender, recursos disponíveis para representação e contexto de aplicação (quando seria utilizada?). **
+**2 - Compare as explicações dadas em cada perspectiva quanto a clareza e facilidade de entendimento, tipo de público alvo, curva de aprendizado necessária para criar e compreender, recursos disponíveis para representação e contexto de aplicação (quando seria utilizada?).**
+> A explicação em linguagem natural é a mais fácil de entender, pois usa palavras simples e não exige conhecimento técnico. É ideal para iniciantes que estão começando a aprender sobre algoritmos.Os diagramas livres também são relativamente fáceis, já que apresentam o algoritmo de forma visual. São bons para quem tem perfil mais visual, mas exigem alguma interpretação do fluxo.O pseudocódigo é mais técnico, exigindo noções básicas de lógica de programação. Ele é intermediário: mais difícil que texto ou imagem, mas ainda acessível para estudantes da área.A representação em código já é mais difícil, pois exige conhecimento da linguagem de programação usada. É voltada a quem já tem prática com programação.Por fim, os diagramas formais (como UML e DFD) são os mais complexos. Exigem domínio de notações técnicas e são mais usados em contextos profissionais.
 
 ## 🧠Por que Modelar?
-Investigação dos motivos pelos quais a modelagem é uma etapa fundamental na engenharia de software e em outras áreas.
+
+**1 - Selecione ao menos três modelos entre os exemplos vistos anteriormente e comente sobre como se adequam aos propósitos da modelagem, considerando as finalidades de Entendimento, Comunicação, Análise, Projeto e Documentação.**
+> O manequim é útil para o projeto de roupas e facilita a comunicação entre profissionais da moda, ao representar o corpo humano de forma prática. O triângulo contribui para o entendimento e análise de conceitos geométricos, sendo bastante usado no ensino. Já a imagem dos músculos humanos apoia o entendimento da anatomia e serve como forma de comunicação em contextos educacionais e científicos. Cada modelo foca em destacar aspectos relevantes da realidade para facilitar o aprendizado ou o desenvolvimento de soluções.
+
+**2 - Sugira representações alternativas que poderiam melhorar ou complementar alguma falha ou fraqueza dessas representações.**
+> Em vez de um manequim fixo, o uso de tabelas de medidas detalhadas e croquis técnicos pode oferecer mais flexibilidade e precisão para diferentes tipos de corpo. Para o triângulo, desenhos com régua e transferidor, ou até animações simples em vídeos didáticos, podem tornar o conceito mais palpável. No caso da imagem dos músculos, atlas anatômicos com recortes em camadas, livros com sobreposições transparentes ou vídeos explicativos são boas alternativas para explorar o corpo humano com mais profundidade, sem depender de recursos tecnológicos avançados.
