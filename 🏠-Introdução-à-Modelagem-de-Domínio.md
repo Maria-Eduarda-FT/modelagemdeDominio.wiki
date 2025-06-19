@@ -1,4 +1,3 @@
-# 🧠 Introdução à Modelagem de Domínio
 Nesta seção, damos os primeiros passos no estudo da Modelagem de Domínio, compreendendo seu papel essencial no desenvolvimento de sistemas e no entendimento de problemas do mundo real. O objetivo aqui é construir uma base sólida sobre o que é modelar, por que modelamos e como modelos podem ser utilizados para representar situações complexas de maneira estruturada e compreensível.
 
 A modelagem de domínio não se limita à construção de diagramas — ela envolve observar, abstrair e comunicar aspectos relevantes de um domínio com clareza. Nesta introdução, discutimos os propósitos da modelagem e como ela se relaciona com os modelos computacionais e conceituais.
