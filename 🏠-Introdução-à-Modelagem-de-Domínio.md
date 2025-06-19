@@ -2,6 +2,8 @@ Nesta seção, damos os primeiros passos no estudo da Modelagem de Domínio, com
 
 A modelagem de domínio não se limita à construção de diagramas — ela envolve observar, abstrair e comunicar aspectos relevantes de um domínio com clareza. Nesta introdução, discutimos os propósitos da modelagem e como ela se relaciona com os modelos computacionais e conceituais. As atividades abaixo foram propostas para estimular a reflexão e aplicar os conceitos iniciais:
 
+# ⚖️Propósitos da Modelagem 
+
 ## 🧩Exemplos de Modelos Gerais 
 
 **1 - Tente lembrar de modelos que você já tenha visto, usado e ou experimentado. Indique ao menos três mais relevantes.**
@@ -52,3 +54,22 @@ A modelagem de domínio não se limita à construção de diagramas — ela envo
 
 **2 - Sugira representações alternativas que poderiam melhorar ou complementar alguma falha ou fraqueza dessas representações.**
 > Em vez de um manequim fixo, o uso de tabelas de medidas detalhadas e croquis técnicos pode oferecer mais flexibilidade e precisão para diferentes tipos de corpo. Para o triângulo, desenhos com régua e transferidor, ou até animações simples em vídeos didáticos, podem tornar o conceito mais palpável. No caso da imagem dos músculos, atlas anatômicos com recortes em camadas, livros com sobreposições transparentes ou vídeos explicativos são boas alternativas para explorar o corpo humano com mais profundidade, sem depender de recursos tecnológicos avançados.
+
+## 🧠Conceitos Básicos
+
+**Reflita sobre o seu próprio modelo mental em relação ao funcionamento deste tipo de aplicação:**
+**1. Considere um cenário de uso, desde o pedido até a efetivação da entrega. Tente descrever brevemente o seu entendimento.**
+
+**2. Descreva:**
+
+**a) Atores envolvidos na aplicação;**
+
+**b) Produtos e artefatos produzidos e manipulados;**
+
+**c) Ações e operações permitidas;**
+
+**d) Os relacionamentos entre todos esses elementos.**
+
+**3 - Com base nos exemplos vistos e nas reflexões anteriores, crie um diagrama ilustrativo que represente este modelo mental.**
+
+**4 - Se possível, compare-o com o modelo criado por outro estudante. Identifique as similaridades e diferenças.**
