@@ -55,7 +55,7 @@ A modelagem de domínio não se limita à construção de diagramas — ela envo
 **2 - Sugira representações alternativas que poderiam melhorar ou complementar alguma falha ou fraqueza dessas representações.**
 > Em vez de um manequim fixo, o uso de tabelas de medidas detalhadas e croquis técnicos pode oferecer mais flexibilidade e precisão para diferentes tipos de corpo. Para o triângulo, desenhos com régua e transferidor, ou até animações simples em vídeos didáticos, podem tornar o conceito mais palpável. No caso da imagem dos músculos, atlas anatômicos com recortes em camadas, livros com sobreposições transparentes ou vídeos explicativos são boas alternativas para explorar o corpo humano com mais profundidade, sem depender de recursos tecnológicos avançados.
 
-## 🧠Conceitos Básicos
+## 🧮Conceitos Básicos
 
 **Reflita sobre o seu próprio modelo mental em relação ao funcionamento deste tipo de aplicação:**
 **1. Considere um cenário de uso, desde o pedido até a efetivação da entrega. Tente descrever brevemente o seu entendimento.**
