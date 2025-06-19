@@ -7,7 +7,7 @@ A modelagem de domínio não se limita à construção de diagramas — ela envo
 **1 - Tente lembrar de modelos que você já tenha visto, usado e ou experimentado. Indique ao menos três mais relevantes.**
 Manequim, triângulo, imagem dos músculos humanos.
 
-**2 - Comente brevemente seu propósito e utilidade. **
+**2 - Comente brevemente seu propósito e utilidade.**
 Um manequim serve como modelo de um corpo para ajudar a imaginar como moldar roupas. Um triângulo representa um modelo de forma geométrica. Por fim, uma imagem dos músculos humanos simula como seria um corpo por dentro e serve como modelo para estudos.
 
 **3 - Indique como tais modelos ajudaram a compreender com maior clareza os sistemas, processos ou conceitos envolvidos, destacando as vantagens e desvantagens dessas representações.**
@@ -20,6 +20,7 @@ Os modelos apresentados ajudam a simplificar e entender melhor conceitos complex
 **a) Linguagem Natural:** O quick sort funciona selecionando um elemento (chamado pivô) e dividindo o array de forma que todos os elementos menores que o pivô fiquem à sua esquerda, e todos os maiores à sua direita. Este processo é aplicado recursivamente às sublistas menores até que o array esteja completamente ordenado.
 
 **b)Diagrama livres:**
+
 ![image](https://github.com/user-attachments/assets/f01a6d9b-75f9-429b-a92d-3af6fc329a9b)
 
 **c)Pseudo-código ou código:** 
