@@ -9,14 +9,19 @@ Os modelos mentais são representações internas que cada pessoa desenvolve par
 **Atividade 1 - Modelagem Individual:**
 1. Pense a respeito do funcionamento de uma plataforma de streaming como a Netflix
 2. Como explicaria o seu funcionamento para alguém?
-> 
+> A Netflix é tipo uma locadora de filmes online. Você paga uma mensalidade e pode assistir quantos filmes e séries quiser. É como ter uma TV a cabo, mas você escolhe o que quer ver na hora que quiser. Eles têm um catálogo gigante de conteúdo que fica armazenado em servidores, e quando você clica em algo, eles mandam o vídeo pela internet pro seu dispositivo.
 3. Sintetize e expresse seu entendimento na forma de um modelo
-> 
+> Usuário → Paga mensalidade → Acessa catálogo → Escolhe filme/série → Assiste
+     ↑                                                                    ↓
+Cadastro/Login ← ← ← ← ← ← ← ← ← ← ← ← ← ← ← ← ← ← ← ← ← ← ← ← ← ← Sistema sugere
 
 **Atividade 2 - Conhecimento Compartilhado:**
 1. Compare com os modelos criados pelos colegas
 2. Discuta similaridades e diferenças
+>  Ao fazer essa comparação, pude perceber que alguns colegas focaram mais na parte técnica, outros na parte de negócios e eu foquei mais na experiência do usuário. Ou seja, o tipo de modelo vai mudar de acordo com o que queremos expressar e para quem (público). Em síntese, todos os modelos concordaram que é necessário haver um pagamento para que então o cliente possa acessar o entretenimento.
+ 
 3. Seria possível definir um modelo combinado e melhor?
+> Usuário se cadastra → Paga assinatura → Sistema de recomendação sugere conteúdo → Usuário escolhe → Servidores entregam o vídeo → Usuário assiste → Sistema aprende preferências → Ciclo se repete
 
 **Modelos de Referência da Netflix:**
 - **Infográfico:** Visão geral do funcionamento para usuários finais
