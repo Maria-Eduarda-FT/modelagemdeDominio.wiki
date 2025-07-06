@@ -1,7 +1,3 @@
-# Modelos Mentais e Conhecimento Compartilhado
-
-Maria Eduarda F. Teixeira edited this page 1 week ago · 3 revisions
-
 Nesta seção, exploramos como os modelos mentais individuais podem ser externalizados e compartilhados, criando uma base comum de conhecimento. O foco está em compreender como diferentes perspectivas sobre um mesmo domínio podem ser integradas e refinadas através do processo colaborativo de modelagem.
 
 Os modelos mentais são representações internas que cada pessoa desenvolve para compreender e interagir com o mundo. Quando externalizamos esses modelos e os compartilhamos, criamos oportunidades para enriquecer nossa compreensão através da diversidade de perspectivas. As atividades práticas demonstram como esse processo funciona em sistemas reais e complexos.
@@ -13,7 +9,9 @@ Os modelos mentais são representações internas que cada pessoa desenvolve par
 **Atividade 1 - Modelagem Individual:**
 1. Pense a respeito do funcionamento de uma plataforma de streaming como a Netflix
 2. Como explicaria o seu funcionamento para alguém?
-3. Sintetize e expresse seu entendimento na forma de um modelo (em papel)
+> 
+3. Sintetize e expresse seu entendimento na forma de um modelo
+> 
 
 **Atividade 2 - Conhecimento Compartilhado:**
 1. Compare com os modelos criados pelos colegas
@@ -30,9 +28,9 @@ Os modelos mentais são representações internas que cada pessoa desenvolve par
 **Atividade 3 - Análise Comparativa:**
 1. A partir dos modelos vistos, refaça os comparativos
 2. Analise e indique o propósito e funcionalidade de cada modelo
-3. Qual é o melhor? Para quem? Por quê?
 
-*Cada modelo serve a um propósito específico: o infográfico é ideal para comunicação com usuários, a arquitetura técnica para desenvolvedores, o modelo de negócios para investidores, e o ecossistema para parceiros estratégicos.*
+3. Qual é o melhor? Para quem? Por quê?
+> Cada modelo serve a um propósito específico: o infográfico é ideal para comunicação com usuários, a arquitetura técnica para desenvolvedores, o modelo de negócios para investidores, e o ecossistema para parceiros estratégicos.
 
 ### 🚗 Como Funciona a Uber?
 
