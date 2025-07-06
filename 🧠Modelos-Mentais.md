@@ -73,26 +73,10 @@ Os modelos mentais são representações internas que cada pessoa desenvolve par
 > * Miro: Legal para trabalhar em grupo, mas às vezes fica confuso com muita gente editando
 > * XMind: Bom para mapas mentais, mas tem muita função que não uso
 
-Limitações que encontrei:
-
-Algumas ferramentas são pagas para recursos mais avançados
-Nem sempre tem o formato exato que eu queria
-Às vezes é mais rápido desenhar no papel mesmo
+Dentre as limitações que encontrei, algumas ferramentas são pagas para recursos mais avançados, nem sempre tem o formato exato que eu queria disponível nas ferramentas, e por fim, às vezes é mais rápido desenhar no papel mesmo.
 
 2. **Refinamento Colaborativo:**
    Considere os diagramas que você esboçou e discutiu com os colegas. Recrie uma versão mais refinada destes diagramas usando as ferramentas digitais.
-
-### 🌐 Atividade: Modelos Mentais (Parte 2)
-
-3. **Expansão para Outros Sistemas:**
-   Considere outras plataformas e sistemas populares. Repita os exercícios feitos com a Netflix e Uber para consolidar e exercitar sua capacidade de modelagem. Escolha ao menos uma opção:
-   - **Spotify:** Plataforma de streaming de música
-   - **AWS:** Serviços de computação em nuvem
-   - **AirBnB:** Plataforma de hospedagem
-   - **Google Search:** Motor de busca
-   - **Twitter/X:** Rede social de microblogging
-   - **TikTok:** Plataforma de vídeos curtos
-   - **WhatsApp:** Aplicativo de mensagens
 
 ### 🎯 Reflexões Importantes
 
