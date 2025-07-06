@@ -25,12 +25,12 @@ Os modelos mentais são representações internas que cada pessoa desenvolve par
 1. A partir dos modelos vistos, refaça os comparativos
 2. Analise e indique o propósito e funcionalidade de cada modelo
 > * Infográfico: Mais fácil de entender, visual, bom para quem não é técnico
-* Arquitetura técnica: Complicado demais, só para programadores
-* Modelo de negócios: Interessante ver como eles ganham dinheiro, bom para investidores
-* Ecossistema: Mostra que não é só a Netflix, tem outras empresas envolvidas
+> * Arquitetura técnica: Complicado demais, só para programadores
+> * Modelo de negócios: Interessante ver como eles ganham dinheiro, bom para investidores
+> * Ecossistema: Mostra que não é só a Netflix, tem outras empresas envolvidas
 
 3. Qual é o melhor? Para quem? Por quê?
-> Cada modelo serve a um propósito específico: o infográfico é ideal para comunicação com usuários, a arquitetura técnica para desenvolvedores, o modelo de negócios para investidores, e o ecossistema para parceiros estratégicos.
+> Cada modelo serve a um propósito específico: o infográfico é ideal para comunicação com usuários, a arquitetura técnica para desenvolvedores, o modelo de negócios para investidores, e o ecossistema para parceiros estratégicos. Portanto, depende de quem está olhando, para mim, o infográfico é melhor porque é simples e explica tudo que preciso saber. Já, para um programador, a arquitetura técnica é mais útil.
 
 ### 🚗 Como Funciona a Uber?
 
@@ -38,47 +38,29 @@ Os modelos mentais são representações internas que cada pessoa desenvolve par
 1. Repita o processo considerando agora o Uber
 2. Pense a respeito do seu funcionamento
 3. Como explicá-lo para alguém?
+> A Uber é um app que conecta quem precisa de carona com quem tem carro e quer ganhar dinheiro. Você abre o app, fala onde está e onde quer ir, o sistema acha um motorista perto de você, ele te busca, você paga pelo app e pronto. É como um táxi, mas mais prático.
 4. Sintetize e expresse seu entendimento na forma de um modelo
+> Passageiro pede corrida → App localiza motoristas próximos → Motorista aceita → Motorista busca passageiro → Viagem acontece → Pagamento automático → Avaliação mútua
 
 **Atividade 2 - Conhecimento Compartilhado:**
 1. Compare com os modelos criados pelos colegas
 2. Discuta similaridades e diferenças
 3. Tente definir um modelo combinado e melhor
-
-**Modelos de Referência da Uber:**
-- **Fluxo de Atividades:** Sequência de interações entre usuário, motorista e plataforma
-- **Modelo de Negócios e Ecossistema:** Estrutura econômica e rede de relacionamentos
-- **Projeção Futura:** Visão estratégica de evolução da plataforma
-- **Arquitetura de Alto Nível:** Componentes técnicos e suas interações
-
-*A Uber apresenta maior complexidade no modelo de negócios por envolver três atores principais (passageiro, motorista, plataforma) com interações em tempo real e aspectos geográficos.*
+> Alguns pensaram no GPS e localização (que eu esqueci), outros falaram da parte financeira (Uber fica com porcentagem), um colega lembrou da questão da segurança, como a verificação de CNH dos motoristas. Em suma, a maioria concordou que o aplicativo é basicamente um "matchmaking" entre passageiro e motorista.  
 
 ### 🚇 Sistema Metroviário
 
 **Reflexão Orientada:**
 1. Pense sobre a importância de ter um modelo claro, simples e conciso para viabilizar seu uso pela população
 2. Que tipo de modelo você propõe para isso?
+> Para o público geral, o modelo deve ser simples e focado no que importa, que é como ir de um lugar para outro. Não precisa ser geograficamente preciso, precisa ser funcional.
 3. O modelo deve refletir fielmente a realidade?
-4. O que deve ser abstraído?
-
-**Modelos de Referência do Metrô de SP:**
-- **Mapa do Sistema:** Representação esquemática focada na usabilidade
-- **Malha Metroferroviária:** Visão integrada com outros modais
-- **Linha Específica:** Detalhamento de uma linha individual
-
-*O mapa do metrô é um exemplo clássico de abstração útil - sacrifica precisão geográfica em favor da clareza de navegação, destacando conexões e sequências de estações.*
-
-## 🛠️ Ferramentas de Modelagem
-
-### 🧠 Mapas Mentais
-- **FreeMind, Mindmeister:** Ferramentas tradicionais para mapeamento mental
-- **GitMind:** Solução colaborativa baseada em nuvem
-- **XMind:** Ferramenta profissional com recursos avançados
-
-### 📊 Diagramas Gerais e UML
-- **Miro, Canva:** Plataformas de colaboração visual
-- **Draw.io:** Ferramenta gratuita para diagramação
-- **PlantUML:** Geração de diagramas a partir de código
+> Não necessariamente, o mapa do metrô é um exemplo perfeito, as linhas não são retas na vida real, mas no mapa elas são. Dessa maneira, isso facilita a leitura e o uso do mapa pelos usuários.
+4. O que deve ser abstraído? 
+> * Distâncias reais entre estações 
+> * Curvas e detalhes geográficos
+> * Estruturas físicas detalhadas
+> * Informações técnicas desnecessárias 
 
 ## 📝 Práticas e Exercícios
 
@@ -86,6 +68,16 @@ Os modelos mentais são representações internas que cada pessoa desenvolve par
 
 1. **Recriação com Ferramentas:**
    Para cada sistema apresentado (Netflix, Uber, Metrô), recrie um dos diagramas vistos usando as ferramentas indicadas. Procure reproduzir o mais próximo possível do original, utilizando os recursos da ferramenta. Comente as diferenças e limitações da ferramenta (se houver).
+
+> * Draw.io: Fácil de usar, tem bastante forma pronta, bom para fazer diagramas simples
+> * Miro: Legal para trabalhar em grupo, mas às vezes fica confuso com muita gente editando
+> * XMind: Bom para mapas mentais, mas tem muita função que não uso
+
+Limitações que encontrei:
+
+Algumas ferramentas são pagas para recursos mais avançados
+Nem sempre tem o formato exato que eu queria
+Às vezes é mais rápido desenhar no papel mesmo
 
 2. **Refinamento Colaborativo:**
    Considere os diagramas que você esboçou e discutiu com os colegas. Recrie uma versão mais refinada destes diagramas usando as ferramentas digitais.
