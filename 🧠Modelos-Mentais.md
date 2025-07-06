@@ -15,7 +15,6 @@ Os modelos mentais são representações internas que cada pessoa desenvolve par
 
     ↑                                                                    ↓
 
-
 Cadastro/Login ← ← ← ← ← ← ← ← ← ← ← ← ← ← ← ← ← ← ← ← ← ← ← ← ← ← Sistema sugere
 
 **Atividade 2 - Conhecimento Compartilhado:**
