@@ -12,9 +12,7 @@ Os modelos mentais são representações internas que cada pessoa desenvolve par
 > A Netflix é tipo uma locadora de filmes online. Você paga uma mensalidade e pode assistir quantos filmes e séries quiser. É como ter uma TV a cabo, mas você escolhe o que quer ver na hora que quiser. Eles têm um catálogo gigante de conteúdo que fica armazenado em servidores, e quando você clica em algo, eles mandam o vídeo pela internet pro seu dispositivo.
 3. Sintetize e expresse seu entendimento na forma de um modelo
 > Usuário → Paga mensalidade → Acessa catálogo → Escolhe filme/série → Assiste
-
     ↑                                                                    ↓
-
 Cadastro/Login ← ← ← ← ← ← ← ← ← ← ← ← ← ← ← ← ← ← ← ← ← ← ← ← ← ← Sistema sugere
 
 **Atividade 2 - Conhecimento Compartilhado:**
