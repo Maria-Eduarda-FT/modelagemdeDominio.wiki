@@ -1,0 +1,1 @@
+Nessa Seção, as atividades do tópico DDD serão documentadas. Dessa maneira, a linha de raciocínio para resolução das atividades ficará o mais claro possível e organizada.
