@@ -6,14 +6,14 @@ Os modelos mentais são representações internas que cada pessoa desenvolve par
 
 ## 🎬 Como Funciona a Netflix?
 
-** Modelagem Individual:**
+**Modelagem Individual:**
 1. Pense a respeito do funcionamento de uma plataforma de streaming como a Netflix
 2. Como explicaria o seu funcionamento para alguém?
 > A Netflix é tipo uma locadora de filmes online. Você paga uma mensalidade e pode assistir quantos filmes e séries quiser. É como ter uma TV a cabo, mas você escolhe o que quer ver na hora que quiser. Eles têm um catálogo gigante de conteúdo que fica armazenado em servidores, e quando você clica em algo, eles mandam o vídeo pela internet pro seu dispositivo.
 3. Sintetize e expresse seu entendimento na forma de um modelo
 > Usuário → Paga mensalidade → Acessa catálogo → Escolhe filme/série → Assiste → Sistema sugere → Cadastro/Login → Ciclo se repete
 
-** Conhecimento Compartilhado:**
+**Conhecimento Compartilhado:**
 1. Compare com os modelos criados pelos colegas
 2. Discuta similaridades e diferenças
 >  Ao fazer essa comparação, pude perceber que alguns colegas focaram mais na parte técnica, outros na parte de negócios e eu foquei mais na experiência do usuário. Ou seja, o tipo de modelo vai mudar de acordo com o que queremos expressar e para quem (público). Em síntese, todos os modelos concordaram que é necessário haver um pagamento para que então o cliente possa acessar o entretenimento.
@@ -21,7 +21,7 @@ Os modelos mentais são representações internas que cada pessoa desenvolve par
 3. Seria possível definir um modelo combinado e melhor?
 > Usuário se cadastra → Paga assinatura → Sistema de recomendação sugere conteúdo → Usuário escolhe → Servidores entregam o vídeo → Usuário assiste → Sistema aprende preferências → Ciclo se repete 
 
-** Análise Comparativa:**
+**Análise Comparativa:**
 1. A partir dos modelos vistos, refaça os comparativos
 2. Analise e indique o propósito e funcionalidade de cada modelo
 > * Infográfico: Mais fácil de entender, visual, bom para quem não é técnico
@@ -34,7 +34,7 @@ Os modelos mentais são representações internas que cada pessoa desenvolve par
 
 ## 🚗 Como Funciona a Uber?
 
-** Modelagem Individual:**
+**Modelagem Individual:**
 1. Repita o processo considerando agora o Uber
 2. Pense a respeito do seu funcionamento
 3. Como explicá-lo para alguém?
@@ -42,7 +42,7 @@ Os modelos mentais são representações internas que cada pessoa desenvolve par
 4. Sintetize e expresse seu entendimento na forma de um modelo
 > Passageiro pede corrida → App localiza motoristas próximos → Motorista aceita → Motorista busca passageiro → Viagem acontece → Pagamento automático → Avaliação mútua
 
-** Conhecimento Compartilhado:**
+**Conhecimento Compartilhado:**
 1. Compare com os modelos criados pelos colegas
 2. Discuta similaridades e diferenças
 3. Tente definir um modelo combinado e melhor
