@@ -1,5 +1,5 @@
 # 📚 Navegação
-- [[🏠 Home / Introdução]]
+- [[Home]]
    - [[🏛️ Introdução à Modelagem de Domínio]]  
    - [[🧠 Modelos Mentais e Conhecimento Compartilhado]]
    - [[📜 Histórico e Evolução das Técnicas de Modelagem]]
