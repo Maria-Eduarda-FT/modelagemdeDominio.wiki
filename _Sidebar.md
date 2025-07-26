@@ -1,6 +1,6 @@
 # 📚 Navegação
-- [[Home]]
-- [[🏠 Introdução à Modelagem de Domínio]]  
+- [[🏠 Home]]
+- [[🏛️ Introdução à Modelagem de Domínio]]  
   - [[⚖️ Propósitos da Modelagem]]
   - [[🧩 Exemplos de Modelos Gerais]]
   - [[💻 Representando Modelos Computacionais]]
