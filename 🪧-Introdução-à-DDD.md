@@ -1,4 +1,4 @@
-### 🧩 Atividade: Analogia
+## 🧩 Atividade: Analogia
 
 **1. Compare e comente como se dá a construção de estradas: feitas sobre caminhos antigos de carroças; planejadas para atender diversas demandas de uma cidade (meio ambiente, fluxo, eficiência, economia, ...)**
 
@@ -12,7 +12,7 @@
 
 > O planejamento estratégico oferece melhores resultados a longo prazo, pois considera todos os stakeholders e cenários futuros, mesmo exigindo maior investimento inicial. É a essência do DDD: investir tempo no entendimento do domínio para criar soluções mais eficazes.
 
-### 📋 Exemplos Práticos
+## 📋 Exemplos Práticos
 
 **1. Estude os exemplos anteriores e faça um breve resumo sobre seu entendimento dos casos;**
 
@@ -26,7 +26,7 @@
 
 > Netflix (microserviços baseados em contextos de negócio) e Amazon (domínios bem definidos para e-commerce, logística e cloud computing).
 
-### ⚠️ Limitações
+## ⚠️ Limitações
 
 **1. Pesquise casos em que a DDD não foi aplicada com sucesso;**
 
@@ -40,7 +40,7 @@
 
 Adoção de arquiteturas mais simples (MVC tradicional), maior foco em prototipagem rápida, ou aplicação gradual dos conceitos DDD conforme o sistema evolui.
 
-### 🎯 Domínio Central
+## 🎯 Domínio Central
 
 **1. Considerando o desenvolvimento de um sistema para um Serviço de Entrega de Comidas, indique quais conceitos poderiam ser considerados para seu Domínio Central;**
 
@@ -54,7 +54,7 @@ Adoção de arquiteturas mais simples (MVC tradicional), maior foco em prototipa
 
 > Sistema de notificações, relatórios gerenciais, integração com redes sociais - são importantes mas não fazem parte do core business, podendo ser tratados como supporting domains.
 
-### 🗣️ Linguagem Ubíqua
+## 🗣️ Linguagem Ubíqua
 
 **Considere o conceito de Voo, no contexto de uma empresa do setor de transporte aéreo.**
 
@@ -66,7 +66,7 @@ Adoção de arquiteturas mais simples (MVC tradicional), maior foco em prototipa
 
 > Operações Aéreas, Vendas e Reservas, Financeiro, Manutenção de Aeronaves - cada um com sua perspectiva específica sobre o conceito de "voo".
 
-### 🤔 Estudo de Caso: Reflexão
+## 🤔 Estudo de Caso: Reflexão
 
 **1. Estaria a equipe caindo em uma armadilha?**
 
@@ -86,8 +86,8 @@ Adoção de arquiteturas mais simples (MVC tradicional), maior foco em prototipa
 
 **5. Caminhamos para uma "Grande Bola de Lama"?**
 
-Exatamente, onde todos os conceitos se misturam sem separação de responsabilidades ou contextos bem definidos.
+> Exatamente, onde todos os conceitos se misturam sem separação de responsabilidades ou contextos bem definidos.
 
 **6. Como lidar com isso?**
 
-Aplicar DDD: estabelecer bounded contexts, definir linguagem ubíqua, identificar aggregates e criar modelos de domínio bem estruturados.
+> Aplicar DDD: estabelecer bounded contexts, definir linguagem ubíqua, identificar aggregates e criar modelos de domínio bem estruturados.
