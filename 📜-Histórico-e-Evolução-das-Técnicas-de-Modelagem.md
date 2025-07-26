@@ -1,6 +1,4 @@
-# 📜⏳🕰️ Histórico e Evolução das Técnicas de Modelagem 
-
-### 🔍 Atividade: Origens e Evolução
+###⏳🕰️ Origens e Evolução
 
 **1 - Pesquise sobre as principais técnicas desenvolvidas ao longo dos anos envolvendo a Modelagem de Software, citando ao menos um exemplo mais notável de cada década.**
 
@@ -40,7 +38,7 @@
 > - "Domain-Driven Design" - Eric Evans (2003)
 > - "Software Architecture for Developers" - Simon Brown (2012)
 >
-> 📄 **Artigos Acadêmicos:**
+> 🔍 **Artigos Acadêmicos:**
 > - "The Entity-Relationship Model" - Peter Chen (1976)
 > - "A Rational Design Process: How and Why to Fake It" - David Parnas (1986)
 > - "Model Driven Architecture" - OMG (2001)
