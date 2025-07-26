@@ -1,7 +1,7 @@
 # 📚 Navegação
 - [[🏠 Home]]
 - [[🏛️ Introdução à Modelagem de Domínio]]  
-  - [[⚖️ Propósitos da Modelagem]]
+  - [[ ⚖️ Propósitos da Modelagem]]
   - [[🧩 Exemplos de Modelos Gerais]]
   - [[💻 Representando Modelos Computacionais]]
   - [[🧠 Por que Modelar?]]
