@@ -1,4 +1,3 @@
-# 📚 Navegação
 - [[🏠 Home]]
 - [[🏛️ Introdução à Modelagem de Domínio]]  
   - [[⚖️ Propósitos da Modelagem]]
